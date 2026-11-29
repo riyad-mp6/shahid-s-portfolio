@@ -1,105 +1,88 @@
 import CaseHeader from "@/components/portfolio/caseStudy/CaseHeader";
-import CaseHero from "@/components/portfolio/caseStudy/CaseHero";
-import CaseObjective from "@/components/portfolio/caseStudy/CaseObjective";
-import CaseWhatWeDid from "@/components/portfolio/caseStudy/CaseWhatWeDid";
-import CaseProcess from "@/components/portfolio/caseStudy/CaseProcess";
-import CaseResults from "@/components/portfolio/caseStudy/CaseResults";
-import CaseConclusion from "@/components/portfolio/caseStudy/CaseConclusion";
+import AdsStory from "@/components/portfolio/caseStudy/AdsStory";
+import Ads3D from "@/components/portfolio/caseStudy/Ads3D";
 import Footer from "@/components/portfolio/Footer";
 import UpButton from "@/components/portfolio/UpButton";
 
-const HERO_IMG = "/image/aline/website1.png";
-const GOOGLE_IMG = "/image/aline/Screenshot190507.png";
-const META_IMG = "/image/aline/Screenshot191539.png";
-const WEBSITE_URL = "https://alignagents.com/";
-
-const TITLE = (
-  <>
-    Real Estate Lead
-    <br />
-    Generation
-  </>
-);
-
-const DETAILS = [
-  { label: "Client", value: "Align Real Estate" },
-  { label: "Role", value: "Paid Ads Manager" },
-  { label: "Market", value: "Florida, United States" },
-  { label: "Duration", value: "3 Months" },
-  { label: "Platforms", value: "Google Ads & Meta Ads" },
-  { label: "Year", value: "2026" },
+const SCREENSHOTS = [
+  { src: "/image/combat/Screenshot32646.png" },
+  { src: "/image/combat/Screenshot35353.png" },
+  { src: "/image/combat/Screenshot53538.png" },
 ];
 
-const OBJECTIVE =
-  "Generate qualified leads in the Florida market through paid advertising on Google Ads and Meta Ads.";
+const HERO = {
+  value: "516.39%",
+  label: "Account ROAS across the full period",
+  sub: "A$630,000+ conversion value tracked",
+};
 
-const WHAT_WE_DID = [
-  "Paid campaign management",
-  "Lead generation",
-  "Campaign optimization",
-  "Performance monitoring",
-  "Cost-per-lead analysis",
+const JOURNEY = [
+  { label: "Monthly revenue", from: "$8K-12K", to: "$42K-46K+" },
+  { label: "Ad spend efficiency (ROAS)", from: "3%", to: "500–600%+" },
 ];
 
-const PROCESS_STEPS = [
-  "Research",
-  "Campaign Setup",
-  "Launch",
-  "Monitor",
-  "Optimize",
-  "Measure Results",
-];
-
-const PROCESS_TEXT =
-  " ";
-
-const STATS = [
-  { value: "$4,584.80", label: "Total Ad Spend" },
-  { value: "282", label: "Total Leads" },
-  { value: "$16.26", label: "Average CPL" },
-  { value: "38", label: "Qualified Leads" },
-  { value: "12", label: "Sales" },
-];
-
-const PLATFORMS = [
+const GROUPS = [
   {
-    name: "Google Ads",
-    summary: "193 Leads · $12.60 CPL",
-    image: GOOGLE_IMG,
-    imageAlt: "Google Ads dashboard performance",
+    title: "Revenue",
+    items: [
+      { label: "Conversion value tracked", value: "A$630,000+" },
+      { label: "Lifetime conversion value", value: "A$1,312,521+" },
+      { label: "Monthly purchases", value: "300+" },
+    ],
   },
   {
-    name: "Meta Ads",
-    summary: "89 Leads · $24.20 CPL",
-    image: META_IMG,
-    imageAlt: "Meta Ads dashboard performance",
+    title: "Scale",
+    items: [
+      { label: "Total purchases", value: "4,090+" },
+      { label: "Clicks driven", value: "151,000+" },
+      { label: "Impressions", value: "3,000,000+" },
+      { label: "Managed spend", value: "A$134,000+" },
+    ],
+  },
+  {
+    title: "Efficiency",
+    items: [
+      { label: "Account ROAS", value: "516.39%" },
+      { label: "Sustained ROAS", value: "500–600%+" },
+      { label: "Branded Search ROAS", value: "700–800%" },
+    ],
   },
 ];
 
-const CONCLUSION =
-  "Over a 3-month paid advertising campaign, we generated 282 leads through Google Ads and Meta Ads, including 38 qualified leads and 12 sales.";
+const CAMPAIGNS = [
+  "Performance Max · top 20% products",
+  "Performance Max · overall catalogue",
+  "Search Branded",
+  "Non-Branded Search",
+  "Shopping",
+  "Retargeting",
+];
+
+const STEPS = [
+  "Restructured campaign architecture",
+  "Implemented top-product segmentation",
+  "Scaled budgets incrementally against proven ROAS targets",
+];
 
 export default function CaseStudy01() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <CaseHeader />
-
       <main>
-        <CaseHero
-          title={TITLE}
-          subtitle="Align Real Estate"
-          image={HERO_IMG}
-          imageAlt="Align Real Estate website screenshot"
-          details={DETAILS}
-          websiteUrl={WEBSITE_URL}
+        <AdsStory
+          title="Google Ads Management — 516% ROAS | $630K Revenue"
+          intro="Managing Google Ads for an established Australian combat sports e-commerce retailer specialising in boxing, Muay Thai, and BJJ — stocking 20,000+ products across leading fight gear brands."
+          hero={HERO}
+          startingPoint="When I took over this account, only branded and non-branded Search campaigns were running with a 3% ROAS, generating $8K-12K/month in sales on $4K–7K ad spend."
+          journey={JOURNEY}
+          groups={GROUPS}
+          campaigns={CAMPAIGNS}
+          cadence="All running simultaneously with weekly optimisation cadence."
+          steps={STEPS}
+          growth="Growth was achieved through continuous daily and weekly optimisations — restructuring campaign architecture, implementing top-product segmentation, and scaling budgets incrementally against proven ROAS targets that compound results month over month."
         />
-        <CaseObjective text={OBJECTIVE} />
-        <CaseWhatWeDid items={WHAT_WE_DID} />
-        <CaseProcess steps={PROCESS_STEPS} text={PROCESS_TEXT} />
-        <CaseResults stats={STATS} platforms={PLATFORMS} />
-        <CaseConclusion>{CONCLUSION}</CaseConclusion>
+        <Ads3D images={SCREENSHOTS} />
       </main>
-
       <Footer />
       <UpButton />
     </div>
