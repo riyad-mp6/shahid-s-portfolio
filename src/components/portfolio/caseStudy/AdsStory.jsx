@@ -19,7 +19,7 @@ function Label({ n, children }) {
   );
 }
 
-export default function AdsStory({ title, intro, hero, journey = [], stats = [], steps = [] }) {
+export default function AdsStory({ badge = "Google Ads · Case Study", title, intro, hero, journey = [], stats = [], steps = [] }) {
   return (
     <section className="relative overflow-hidden pt-32 pb-8 sm:pt-40">
       {/* Glow behind the number */}
@@ -43,7 +43,7 @@ export default function AdsStory({ title, intro, hero, journey = [], stats = [],
             {...reveal()}
             className="rounded-full border border-blue-400/40 bg-blue-500/10 px-4 py-1.5 text-[11px] font-semibold uppercase tracking-[0.18em] text-blue-200"
           >
-            Google Ads · Case Study
+            {badge}
           </motion.span>
 
           <motion.p

@@ -1,103 +1,59 @@
 import CaseHeader from "@/components/portfolio/caseStudy/CaseHeader";
-import CaseHero from "@/components/portfolio/caseStudy/CaseHero";
-import CaseObjective from "@/components/portfolio/caseStudy/CaseObjective";
-import CaseWhatWeDid from "@/components/portfolio/caseStudy/CaseWhatWeDid";
-import CaseProcess from "@/components/portfolio/caseStudy/CaseProcess";
-import CaseResults from "@/components/portfolio/caseStudy/CaseResults";
-import CaseConclusion from "@/components/portfolio/caseStudy/CaseConclusion";
+import AdsStory from "@/components/portfolio/caseStudy/AdsStory";
+import Ads3D from "@/components/portfolio/caseStudy/Ads3D";
 import Footer from "@/components/portfolio/Footer";
 import UpButton from "@/components/portfolio/UpButton";
 
-const HERO_IMG = "/image/truestory/website.png";
-const GOOGLE_IMG = "/image/truestory/Screenshot225018.png";
-const META_IMG = "/image/truestory/Screenshot182920.png";
-
-const WEBSITE_URL = "https://truestoryrealty.com/";
-
-const TITLE = (
-  <>
-    Real Estate Lead
-    <br />
-    Generation
-  </>
-);
-
-const DETAILS = [
-  { label: "Client", value: "True Story Realty" },
-  { label: "Role", value: "Paid Ads Manager" },
-  { label: "Market", value: "Los Angeles, United States" },
-  { label: "Duration", value: "3 Months" },
-  { label: "Platforms", value: "Google Ads & Meta Ads" },
-  { label: "Year", value: "(Jan-Mar) 2026" },
+// Add later, e.g. "/image/taxi/google1.png"
+const SCREENSHOTS = [
+  { src: "/image/taxi/Screenshot1355.png" },
+  { src: "/image/taxi/Screenshot21646.png" },
+  { src: "/image/taxi/Screenshot2157645.png" },
 ];
 
-const OBJECTIVE =
-  "The objective was to generate real-estate leads in the Los Angeles market through paid advertising on Google & Meta Ads.";
 
-const WHAT_WE_DID = [
-  "Paid campaign management",
-  "Lead generation",
-  "Campaign optimization",
-  "Performance monitoring",
-  "Cost-per-lead analysis",
+const HERO = {
+  value: "12.8K",
+  label: "Leads generated, Mar – Aug 2026",
+  sub: "£5.05 cost per lead",
+};
+
+const JOURNEY = [
+  { label: "Avg CPC", from: "£7-8", to: "£3.06" },
+  { label: "Cost per lead", from: "£12-15", to: "£5.05" },
 ];
-
-const PROCESS_STEPS = [
-  "Research",
-  "Campaign Setup",
-  "Launch",
-  "Monitor",
-  "Optimize",
-  "Measure Results",
-];
-
-const PROCESS_TEXT =
-  "";
 
 const STATS = [
-  { value: "$5,050", label: "Total Ad Spend" },
-  { value: "310", label: "Total Leads" },
-  { value: "$16.29", label: "Average CPL" },
-  { value: "44", label: "Qualified Leads" },
-  { value: "14", label: "Sales" },
+  { value: "£64.4K", label: "Total ad spend" },
+  { value: "21K", label: "Clicks" },
+  { value: "10.30%", label: "Conversion rate" },
+  { value: "54.71%", label: "Impression share" },
+  { value: "£3.06", label: "Avg CPC" },
+  { value: "4", label: "Campaigns (scaled from 2)" },
 ];
 
-const PLATFORMS = [
-  {
-    name: "Google Ads",
-    summary: "214 Leads · $13.41 CPL",
-    image: GOOGLE_IMG,
-    imageAlt: "Google Ads dashboard performance",
-  },
-  {
-    name: "Meta Ads",
-    summary: "96 Leads · $22.71 CPL",
-    image: META_IMG,
-    imageAlt: "Meta Ads dashboard performance",
-  },
+const STEPS = [
+  "Researched competitors and the market",
+  "Launched 2 lead-generation campaigns for high-intent users",
+  "Optimised daily: bids, audiences, ad creatives",
+  "Scaled to 4 campaigns as performance improved",
 ];
-
-const CONCLUSION =
-  "We generated 310 leads through Google Ads and Meta Ads, including 44 qualified leads and 14 sales, with a total advertising spend of $5,050.";
 
 export default function CaseStudy02() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <CaseHeader />
       <main>
-        <CaseHero
-          title={TITLE}
-          subtitle="True Story Realty"
-          image={HERO_IMG}
-          imageAlt="True Story Realty website screenshot"
-          details={DETAILS}
-          websiteUrl={WEBSITE_URL}
+        <AdsStory
+          badge="Google Ads · Lead Generation"
+          title="Taxi & Airport Transfer Service — 12.8K Leads at £5.05"
+          intro="The client had never run Google Ads and struggled to get leads. I built the strategy from scratch, starting with 2 campaigns and scaling to 4, keeping CPC low and conversion high despite tough competition."
+          hero={HERO}
+          journey={JOURNEY}
+          stats={STATS}
+          steps={STEPS}
         />
-        <CaseObjective text={OBJECTIVE} />
-        <CaseWhatWeDid items={WHAT_WE_DID} />
-        <CaseProcess steps={PROCESS_STEPS} text={PROCESS_TEXT} />
-        <CaseResults stats={STATS} platforms={PLATFORMS} />
-        <CaseConclusion>{CONCLUSION}</CaseConclusion>
+        <Ads3D images={SCREENSHOTS} />
       </main>
       <Footer />
       <UpButton />
