@@ -3,7 +3,8 @@ import { Mail, ArrowUpRight } from "lucide-react";
 
 const EMAIL = "zii.shahidulislam@gmail.com";
 const MAIL_URL = `https://mail.google.com/mail/?view=cm&fs=1&to=${EMAIL}`;
-const COMPANY_NAME = "Rapid Growth";
+const SCHOOL_NAME = "Premier University";
+const SCHOOL_URL = "https://puc.ac.bd/";
 
 const EASE = [0.16, 1, 0.3, 1];
 
@@ -58,7 +59,7 @@ export default function Contact() {
               <ArrowUpRight className="h-5 w-5 shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
             </motion.a>
 
-            {/* Employer: plain text, right below the mail */}
+            {/* Education, right below the mail */}
             <motion.p
               initial={{ opacity: 0, y: 20 }}
               whileInView={{ opacity: 1, y: 0 }}
@@ -66,8 +67,15 @@ export default function Contact() {
               transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
               className="text-sm text-muted-foreground"
             >
-              Current employee at{" "}
-              <span className="font-semibold text-white">{COMPANY_NAME}</span>
+              Student of{" "}
+              <a
+                href={SCHOOL_URL}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-semibold text-white underline-offset-4 hover:underline"
+              >
+                {SCHOOL_NAME}
+              </a>
             </motion.p>
           </div>
         </motion.div>

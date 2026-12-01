@@ -47,7 +47,7 @@ export default function CaseStudy02() {
         <AdsStory
           badge="Google Ads · Lead Generation"
           title="Taxi & Airport Transfer Service — 12.8K Leads at £5.05"
-          intro="The client had never run Google Ads and struggled to get leads. I built the strategy from scratch, starting with 2 campaigns and scaling to 4, keeping CPC low and conversion high despite tough competition."
+          intro="The client had never run Google Ads and struggled to get leads. We built the strategy from scratch, starting with 2 campaigns and scaling to 4, keeping CPC low and conversion high despite tough competition."
           hero={HERO}
           journey={JOURNEY}
           stats={STATS}

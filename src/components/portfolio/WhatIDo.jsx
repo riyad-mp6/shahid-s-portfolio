@@ -37,7 +37,7 @@ export default function WhatIDo() {
           transition={{ duration: 0.7, ease: EASE }}
           className="text-3xl font-bold uppercase tracking-[-0.02em] text-white sm:text-5xl"
         >
-          What I Do
+          What I'm Capable Of Doing
         </motion.h2>
 
         <div className="mt-10 grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-4">

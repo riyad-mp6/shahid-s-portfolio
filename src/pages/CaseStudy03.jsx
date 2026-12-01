@@ -1,140 +1,55 @@
 import CaseHeader from "@/components/portfolio/caseStudy/CaseHeader";
-import CaseHero from "@/components/portfolio/caseStudy/CaseHero";
-import CaseObjective from "@/components/portfolio/caseStudy/CaseObjective";
-import HapeWhatWeDid from "@/components/portfolio/caseStudy/HapeWhatWeDid";
-import HapeProcess from "@/components/portfolio/caseStudy/HapeProcess";
-import HapeResults from "@/components/portfolio/caseStudy/HapeResults";
-import CaseConclusion from "@/components/portfolio/caseStudy/CaseConclusion";
+import AdsStory from "@/components/portfolio/caseStudy/AdsStory";
+import Ads3D from "@/components/portfolio/caseStudy/Ads3D";
 import Footer from "@/components/portfolio/Footer";
 import UpButton from "@/components/portfolio/UpButton";
 
-
-const HERO_IMG = "/image/hapetoys/website.3.png";
-const GOOGLE_IMG = "/image/hapetoys/Screenshot184129.png";
-const META_IMG = "/image/hapetoys/Screenshot204658.png";
-
-const WEBSITE_URL = "https://toys.hape.com/";
-
-const TITLE = (
-  <>
-    E-commerce Sales
-    <br />
-    Generation
-  </>
-);
-
-const DETAILS = [
-  { label: "Client", value: "Hape Holding AG" },
-  { label: "Industry", value: "Children's & Educational Toys" },
-  { label: "Role", value: "Paid Ads Manager" },
-  { label: "Market", value: "United States" },
-  { label: "Duration", value: "4 Months" },
-  { label: "Platforms", value: "Google Ads & Meta Ads" },
-  { label: "Year", value: "2025" },
+// Add later, e.g. "/image/clothing/google1.png"
+const SCREENSHOTS = [
+  { src: "/image/clothing/Screenshot101119.png" },
+  { src: "/image/clothing/Screenshot101146.png" },
+  { src: "/image/clothing/Screenshot101134.png" },
 ];
 
-const OBJECTIVE =
-  "Focused on attracting potential customers, driving product-page traffic, and converting shopping interest into purchases while monitoring advertising costs and sales performance.";
 
-const WHAT_WE_DID = [
-  {
-    title: "Paid Campaign Management",
-  },
-  {
-    title: "Product Promotion",
-  },
-  {
-    title: "Campaign Monitoring",
+const HERO = {
+  value: "20x",
+  label: "ROAS on a $40K ad spend",
+  sub: "$790K+ in revenue",
+};
 
-  },
-  {
-    title: "Campaign Optimization",
-  
-  },
-  {
-    title: "Sales Performance Analysis",
-
-  },
+const JOURNEY = [
+  { label: "Ad spend", from: "$40K", to: "$790K+ revenue" },
 ];
-
-const PROCESS_STEPS = [
-  {
-    title: "Product & Audience Research",
-  },
-  {
-    title: "Channel & Campaign Planning",
-  },
-  {
-    title: "Campaign & Creative Launch",
-  },
-  {
-    title: "Performance & Purchase Optimization",
-  },
-  {
-    title: "Budget & Product Performance Review",
-  },
-  {
-    title: "Revenue & Attribution Analysis",
-  },
-];
-
-const PROCESS_TEXT = "";
 
 const STATS = [
-  { value: "$32,000", label: "Total Ad Spend" },
-  { value: "2,050", label: "Unique Store Orders" },
-  { value: "$123,000", label: "Store Revenue" },
-  { value: "3.84×", label: "Revenue / Ad Spend" },
+  { value: "$40K", label: "Ad spend" },
+  { value: "$790K+", label: "Revenue" },
+  { value: "~20x", label: "ROAS" },
 ];
 
-const PLATFORMS = [
-  {
-    name: "Google Ads",
-    summary: "$18,000 Spend · 4.67× ROAS",
-    metrics: [
-      { label: "Ad Spend", value: "$18,000" },
-      { label: "Purchases", value: "1,400" },
-      { label: "Cost per Purchase", value: "$12.86" },
-      { label: "Attributed Revenue", value: "$84,000" },
-    ],
-    image: GOOGLE_IMG,
-    imageAlt: "Google Ads dashboard performance",
-  },
-  {
-    name: "Meta Ads",
-    summary: "$14,000 Spend · 4.29× ROAS",
-    metrics: [
-      { label: "Ad Spend", value: "$14,000" },
-      { label: "Purchases", value: "1,000" },
-      { label: "Cost per Purchase", value: "$14.00" },
-      { label: "Attributed Revenue", value: "$60,000" },
-    ],
-    image: META_IMG,
-    imageAlt: "Meta Ads dashboard performance",
-  },
+const STEPS = [
+  "Hyper-targeted audience research",
+  "High-converting ad creatives",
+  "A/B testing and audience segmentation",
+  "Continuous performance monitoring and optimisation",
 ];
-
-const CONCLUSION =
-  "The campaign focused on driving product interest, generating purchases, and evaluating advertising efficiency through cost-per-purchase and return-on-ad-spend metrics.";
 
 export default function CaseStudy03() {
   return (
     <div className="min-h-screen bg-background text-foreground">
       <CaseHeader />
       <main>
-        <CaseHero
-          title={TITLE}
-          subtitle="Hape Holding AG"
-          image={HERO_IMG}
-          imageAlt="Hape Toys website screenshot"
-          details={DETAILS}
-          websiteUrl={WEBSITE_URL}
+        <AdsStory
+          badge="Paid Ads · E-commerce"
+          title="$40K Spent → $790K Revenue — E-Commerce Clothing Brand"
+          intro="We built campaigns for an e-commerce clothing brand to maximise conversions while scaling profitably, turning ad spend into revenue with steady returning customers."
+          hero={HERO}
+          journey={JOURNEY}
+          stats={STATS}
+          steps={STEPS}
         />
-        <CaseObjective text={OBJECTIVE} />
-        <HapeWhatWeDid items={WHAT_WE_DID} />
-        <HapeProcess steps={PROCESS_STEPS} text={PROCESS_TEXT} />
-        <HapeResults stats={STATS} platforms={PLATFORMS} />
-        <CaseConclusion>{CONCLUSION}</CaseConclusion>
+        <Ads3D images={SCREENSHOTS} />
       </main>
       <Footer />
       <UpButton />

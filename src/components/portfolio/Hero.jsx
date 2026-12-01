@@ -84,7 +84,7 @@ export default function Hero() {
               {...rise(2)}
               className="mt-6 max-w-2xl text-[15px] leading-relaxed text-muted-foreground sm:text-base"
             >
-              specializing in paid search, paid social, and conversion optimization. 7 projects across 4 industries, with $1M+ in tracked and estimated revenue impact.
+              Currently specializing in paid search, paid social, and conversion optimization. 3 projects, with $1M+ in tracked and estimated revenue impact.
             </motion.p>
           </div>
 
@@ -166,7 +166,7 @@ export default function Hero() {
           className="mt-16 max-w-3xl sm:mt-20"
         >
           <h2 className="text-3xl font-bold uppercase leading-[0.98] tracking-[-0.02em] text-white sm:text-4xl lg:text-5xl">
-           I Study How Businesses Grow.
+           STUDENT OF BUSINESS SCHOOL
           </h2>
           <div className="mt-6 space-y-4 text-[15px] leading-relaxed text-muted-foreground sm:text-base">
             <p>
