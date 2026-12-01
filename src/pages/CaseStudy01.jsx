@@ -43,7 +43,7 @@ export default function CaseStudy01() {
       <main>
         <AdsStory
           title="Google Ads Management — 516% ROAS | $630K Revenue"
-          intro="Managing Google Ads for an established Australian combat sports retailer (boxing, Muay Thai, BJJ) with 20,000+ products. When I took over, only branded and non-branded Search was running."
+          intro="Managing Google Ads for an established Australian combat sports retailer (boxing, Muay Thai, BJJ) with 20,000+ products. When we took over, only branded and non-branded Search was running."
           hero={HERO}
           journey={JOURNEY}
           stats={STATS}

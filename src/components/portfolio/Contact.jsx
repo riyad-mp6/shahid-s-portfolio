@@ -58,26 +58,6 @@ export default function Contact() {
               </span>
               <ArrowUpRight className="h-5 w-5 shrink-0 text-muted-foreground transition-all duration-300 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-white" />
             </motion.a>
-
-            {/* Education, right below the mail */}
-            <motion.p
-              initial={{ opacity: 0, y: 20 }}
-              whileInView={{ opacity: 1, y: 0 }}
-              viewport={{ once: true, margin: "-60px" }}
-              transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
-              className="text-sm text-muted-foreground"
-            >
-              Student at{" "}
-              <a
-                href={SCHOOL_URL}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="font-semibold text-white underline-offset-4 hover:underline"
-              >
-                {SCHOOL_NAME}
-                 
-              </a> | BBA in Marketing
-            </motion.p>
           </div>
         </motion.div>
       </div>

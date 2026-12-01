@@ -73,19 +73,35 @@ export default function Hero() {
               Hi, I’m Shahidul
             </motion.h1>
 
-            <motion.p
-              {...rise(1)}
-              className="mt-3 text-base font-semibold uppercase tracking-[0.18em] text-white/80 sm:text-lg"
-            >
-              Digital &amp; Performance Marketer
-            </motion.p>
+           <motion.div
+  {...rise(1)}
+  className="mt-4 flex flex-col gap-2 sm:flex-row sm:items-center sm:gap-4"
+>
+  <span className="inline-flex items-center gap-2.5 text-base font-semibold text-white sm:text-lg">
+    <span className="h-2 w-2 rounded-full bg-blue-500 shadow-[0_0_12px_rgba(59,130,246,0.9)]" />
+    BBA in Marketing
+  </span>
+
+  <span aria-hidden className="hidden h-5 w-px bg-white/25 sm:block" />
+
+  <span className="text-sm text-white/60 sm:text-base">
+    Student at{" "}
+    <a
+      href="https://puc.ac.bd/"
+      target="_blank"
+      rel="noopener noreferrer"
+      className="font-semibold text-white underline-offset-4 transition-colors hover:text-blue-300 hover:underline"
+    >
+      Premier University
+    </a>
+  </span>
+</motion.div>
 
             <motion.p
               {...rise(2)}
               className="mt-6 max-w-2xl text-[15px] leading-relaxed text-muted-foreground sm:text-base"
             >
-              Currently specializing in paid search, paid social, and conversion optimization. 3 projects, with $1M+ in tracked and estimated revenue impact.
-            </motion.p>
+            Alongside my studies, I'm currently specializing in paid search, paid social, and conversion optimization. I've completed three projects with $1M+ in tracked and estimated revenue impact.            </motion.p>
           </div>
 
           {/* Right: buttons */}
