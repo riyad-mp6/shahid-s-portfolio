@@ -6,7 +6,7 @@ const EASE = [0.16, 1, 0.3, 1];
 const STATS = [
   { to: 1, decimals: 0, prefix: "$", suffix: "M+", label: "Revenue Tracked" },
   { to: 200, decimals: 0, prefix: "$", suffix: "K+", label: "Ad Spend Managed" },
-  { to: 16.9, decimals: 1, suffix: "K+", label: "Purchases & Leads" },
+  { to: 27, decimals: 0, suffix: "K+", label: "Purchases & Leads" },
   { to: 172, decimals: 0, suffix: "K+", label: "Clicks Driven" },
 ];
 
@@ -14,9 +14,7 @@ const SKILLS = [
   "Google Ads",
   "Meta Ads",
   "Google Analytics 4",
-  "Lead Generation",
-  "Conversion Tracking",
-  "A/B Testing",
+  "Semrush",
   "Audience Research",
   "Budget Optimization",
   "Campaign Scaling",
@@ -69,7 +67,7 @@ export default function QuickResults() {
           transition={{ duration: 0.6, ease: EASE }}
           className="text-xs font-bold uppercase tracking-[0.18em] text-white sm:text-sm"
         >
-          Quick Results
+          Project Highlights
         </motion.p>
 
         <div className="mt-8 grid grid-cols-2 gap-px overflow-hidden rounded-2xl border border-white/10 bg-white/10 lg:grid-cols-4">

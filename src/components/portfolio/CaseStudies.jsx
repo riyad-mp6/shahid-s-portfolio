@@ -6,7 +6,7 @@ const EASE = [0.16, 1, 0.3, 1];
 const CASES = [
   { n: "01", platform: "Google Ads", industry: "Combat Sports Retail", value: "516%", label: "Account ROAS", live: true },
   { n: "02", platform: "Google Ads", industry: "Taxi & Airport Transfers", value: "12.8K", label: "Leads generated", live: true },
-  { n: "03", platform: "Meta Ads", industry: "E-commerce Clothing", value: "20x", label: "ROAS", live: true },
+  { n: "03", platform: "Meta Ads", industry: "E-commerce Clothing", value: "15k+", label: "Purchases", live: true },
 ];
 
 export default function CaseStudies() {

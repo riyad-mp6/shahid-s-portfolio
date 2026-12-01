@@ -67,7 +67,7 @@ export default function Contact() {
               transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
               className="text-sm text-muted-foreground"
             >
-              Student of{" "}
+              Student at{" "}
               <a
                 href={SCHOOL_URL}
                 target="_blank"
@@ -75,7 +75,8 @@ export default function Contact() {
                 className="font-semibold text-white underline-offset-4 hover:underline"
               >
                 {SCHOOL_NAME}
-              </a>
+                 
+              </a> | BBA in Marketing
             </motion.p>
           </div>
         </motion.div>
